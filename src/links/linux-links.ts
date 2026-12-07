@@ -15,6 +15,10 @@ export class LinuxLinks extends AbstractLinks {
     // Map of cuda SemVer version to download URL
     this.cudaVersionToURL = new Map([
       [
+        '13.5.1',
+        'https://developer.download.nvidia.com/compute/cuda/13.5.1/local_installers/cuda_13.5.1_linux.run'
+      ],
+      [
         '13.5.0',
         'https://developer.download.nvidia.com/compute/cuda/13.5.0/local_installers/cuda_13.5.0_linux.run'
       ],
